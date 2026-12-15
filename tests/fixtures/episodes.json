@@ -1,0 +1,16 @@
+{
+  "total": 10000,
+  "current_page": 1,
+  "last_page": 1000,
+  "data": [
+    {
+      "id": 424537,
+      "slug": "rahsepar",
+      "title": "یاران - ایران",
+      "entity_type": "podcast",
+      "object_type": "album",
+      "duration_detail": "10:10",
+      "channel_title": "رهسپار"
+    }
+  ]
+}

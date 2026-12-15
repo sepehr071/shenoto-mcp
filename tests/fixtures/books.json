@@ -1,0 +1,16 @@
+{
+  "total": 649,
+  "current_page": 1,
+  "last_page": 65,
+  "data": [
+    {
+      "id": 76120,
+      "slug": "jeihoon",
+      "title": "کتاب صوتی ایران باستان باب اول کلیات(تقسیم تاریخ ایران)",
+      "entity_type": "audio_book",
+      "object_type": "album",
+      "duration_detail": "10:42:10",
+      "channel_title": "انتشارات جیحون"
+    }
+  ]
+}

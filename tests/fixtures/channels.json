@@ -1,0 +1,15 @@
+{
+  "total": 472,
+  "current_page": 1,
+  "last_page": 95,
+  "data": [
+    {
+      "id": 48304,
+      "slug": "دغدغه-ایران-feed",
+      "title": "دغدغه ایران",
+      "entity_type": "podcast",
+      "object_type": "channel",
+      "album_count": 100
+    }
+  ]
+}
